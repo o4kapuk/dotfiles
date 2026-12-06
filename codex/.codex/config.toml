@@ -5,7 +5,7 @@ model_reasoning_effort = "medium"
 screen_reader_detection_done = true
 
 [tui.model_availability_nux]
-"gpt-6.1-sol" = 1
+"gpt-6.1-sol" = 2
 
 [projects."/workspaces/screeps-codespace"]
 trust_level = "trusted"
