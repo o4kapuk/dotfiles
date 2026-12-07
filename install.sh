@@ -47,5 +47,5 @@ if ! pgrep -f '[o]pencode serve' >/dev/null; then
 fi
 
 if ! pgrep -f 't3 serve' >/dev/null; then
-    setsid -f ~/.local/bin/t3 serve </dev/null >/dev/null 2>&1
+    T3CODE_SERVER_BROWSER_SANDBOX=0 setsid -f ~/.local/bin/t3 serve </dev/null >/dev/null 2>&1
 fi
